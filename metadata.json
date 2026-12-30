@@ -1,0 +1,6 @@
+{
+  "name": "Sapheira",
+  "description": "سافیرا — روایتی چهاربخشی و تعاملی از سفر انگشتر یاقوت کبود.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
